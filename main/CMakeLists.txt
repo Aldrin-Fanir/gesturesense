@@ -1,2 +1,2 @@
-idf_component_register(SRCS "main.cpp"
-                    INCLUDE_DIRS ".")
+idf_component_register(SRCS "main.cpp" "mpu6500.cpp"
+                       INCLUDE_DIRS ".")
